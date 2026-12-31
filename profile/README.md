@@ -1,7 +1,7 @@
 <div align="center">
   <img src="./herdo.png" width="344" alt="A spotted dog runs towards a sheep on a green hillside." />
   <h1>Herdo Lab</h1>
-  <p><em>Applied doubt.</em></p>
+  <p><em>Exercises in futility.</em></p>
 </div>
 
 ---
