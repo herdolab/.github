@@ -1,14 +1,9 @@
 <div align="center">
-  <img src="./herdo.png" width="344" alt="На зелёном склоне замерла овца. По холму к ней бежит пятнистый пёс. Вдалеке дом с красной крышей." />
+  <img src="./herdo.png" width="344" alt="A spotted dog runs towards a sheep on a green hillside." />
   <h1>Herdo Lab</h1>
-  <p><em>Одна овца отбилась от стада. За ней побежала лаборатория.</em></p>
+  <p><em>Applied doubt.</em></p>
 </div>
-
-Мы делаем короткие мультфильмы и изучаем, как люди запоминают истории.
-
-**Herdo Daily · На обороте** — отрывной календарь. На одной стороне день, праздник и совет для сада. На другой — настоящая новость, рассказанная так, чтобы её захотелось переслать за завтраком.
 
 ---
 
-Иллюстрация · **Юля Романова**<br>
-[GitHub · ponyolttlfsh](https://github.com/ponyolttlfsh) · [Instagram · yuliaromanova.ori](https://www.instagram.com/yuliaromanova.ori)
+Illustration by **Yulia Romanova** · [GitHub](https://github.com/ponyolttlfsh) · [Instagram](https://www.instagram.com/yuliaromanova.ori)
